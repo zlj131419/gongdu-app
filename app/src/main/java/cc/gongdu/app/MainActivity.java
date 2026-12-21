@@ -26,7 +26,7 @@ public class MainActivity extends Activity {
             }
         });
         setContentView(web);
-        web.loadUrl("https://gongdu.cc.cd/");
+        web.loadUrl("https://gongdu.bbroot.com/");
     }
     @Override public void onBackPressed() {
         if (web != null && web.canGoBack()) web.goBack(); else super.onBackPressed();
